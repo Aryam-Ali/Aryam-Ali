@@ -13,7 +13,7 @@
 
 I am a Computer Science student at Imam Mohammad Ibn Saud Islamic University (IMSIU), with a strong interest in Digital Forensics and Artificial Intelligence.
 
-I enjoy solving complex problems, leading collaborative projects, exploring emerging technologies, and continuously developing my technical knowledge and practical skills.
+I enjoy solving complex problems, leading collaborative projects, and creating human-centered technology that addresses real-world challenges. I am passionate about exploring emerging technologies and continuously developing my technical knowledge and practical skills.
 
 ## Education
 
