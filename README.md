@@ -19,8 +19,7 @@ I enjoy solving complex problems, leading collaborative projects, and creating h
 
 **Imam Mohammad Ibn Saud Islamic University (IMSIU)**
 
-- Bachelor's Degree in Computer Science
-- Currently pursuing my degree
+Currently pursuing my Bachelor's degree in Computer Science.
 
 ## Areas of Interest
 
