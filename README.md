@@ -31,7 +31,6 @@ Currently pursuing my Bachelor's degree in Computer Science.
 ## Programming Languages
 
 ![Java](https://img.shields.io/badge/Java-9B83BE?style=for-the-badge)
-![C](https://img.shields.io/badge/C-9B83BE?style=for-the-badge&logo=c&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-9B83BE?style=for-the-badge)
 ![Dart](https://img.shields.io/badge/Dart-9B83BE?style=for-the-badge&logo=dart&logoColor=white)
 
@@ -40,7 +39,6 @@ Currently pursuing my Bachelor's degree in Computer Science.
 ![Flutter](https://img.shields.io/badge/Flutter-70558D?style=for-the-badge&logo=flutter&logoColor=white)
 ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-70558D?style=for-the-badge)
 ![Figma](https://img.shields.io/badge/Figma-70558D?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-70558D?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-70558D?style=for-the-badge&logo=github&logoColor=white)
 
 ## Connect With Me
