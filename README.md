@@ -1,17 +1,17 @@
 
-<h1 align="center">Aryam Alshehri</h1>
+<h1 align="center">Hi, I'm Aryam Alshehri</h1>
 
 <p align="center">
-  <b>Computer Science Student | IMSIU</b>
+  <b>Computer Science Student at IMSIU</b>
   <br>
-  Digital Forensics & Artificial Intelligence
+  Digital Forensics & Artificial Intelligence Enthusiast
 </p>
 
 ---
 
 ## About Me
 
-I am a Computer Science student based in Riyadh, Saudi Arabia, with a strong interest in Digital Forensics and Artificial Intelligence.
+I am a Computer Science student at Imam Mohammad Ibn Saud Islamic University (IMSIU), with a strong interest in Digital Forensics and Artificial Intelligence.
 
 I enjoy solving complex problems, leading collaborative projects, exploring emerging technologies, and continuously developing my technical knowledge and practical skills.
 
@@ -20,7 +20,6 @@ I enjoy solving complex problems, leading collaborative projects, exploring emer
 **Imam Mohammad Ibn Saud Islamic University (IMSIU)**
 
 - Bachelor's Degree in Computer Science
-- Riyadh, Saudi Arabia
 - Currently pursuing my degree
 
 ## Areas of Interest
