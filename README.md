@@ -45,4 +45,4 @@ Currently pursuing my Bachelor's degree in Computer Science.
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-9B83BE?style=for-the-badge)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-9B83BE?style=for-the-badge)](https://www.linkedin.com/in/aryam-alshehri-70b1063b0/)
