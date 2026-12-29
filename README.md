@@ -18,35 +18,43 @@
 
 I am a Computer Science student at Imam Mohammad Ibn Saud Islamic University (IMSIU), with a particular interest in Digital Forensics, Artificial Intelligence, and Cybersecurity.
 
-I am fascinated by how technology can be used to investigate complex problems, develop intelligent systems, and create meaningful solutions that address real-world challenges.
+I am curious about how computer systems work beneath the surface, how digital evidence can reveal what happened, and how intelligent systems make decisions.
 
-Through academic and collaborative projects, I have gained practical experience in compiler development, artificial intelligence algorithms, database systems, application development, and human-centered design.
+My academic experience spans compiler development, adversarial search algorithms, database systems, mobile application development, and human-centered AI.
 
-Beyond technical development, I value analytical thinking, research, collaborative leadership, and innovation. I enjoy taking ideas from their initial concept through design, implementation, and evaluation.
+I particularly enjoy creating technology that considers how people think, interact, and experience the world. Accessibility, usability, and human control are important considerations in the solutions I design.
 
-## Technical Expertise
+Having led several collaborative academic projects, I also enjoy bringing different perspectives together and taking ideas from initial research through implementation, experimentation, and evaluation.
+
+## Technical Skills
 
 ### Programming Languages
 
-![Java](https://img.shields.io/badge/Java-9B83BE?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-9B83BE?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-9B83BE?style=flat-square)
-![Dart](https://img.shields.io/badge/Dart-9B83BE?style=flat-square&logo=dart&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Java-9B83BE?style=flat-square&logo=openjdk&logoColor=white" width="78" alt="Java">
+  <img src="https://img.shields.io/badge/Python-9B83BE?style=flat-square&logo=python&logoColor=white" width="100" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-9B83BE?style=flat-square" width="48" alt="SQL">
+  <img src="https://img.shields.io/badge/Dart-9B83BE?style=flat-square&logo=dart&logoColor=white" width="78" alt="Dart">
+</p>
 
 ### Development & Design
 
-![Flutter](https://img.shields.io/badge/Flutter-70558D?style=flat-square&logo=flutter&logoColor=white)
-![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-70558D?style=flat-square&logo=oracle&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-70558D?style=flat-square&logo=streamlit&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-70558D?style=flat-square&logo=figma&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-70558D?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-70558D?style=flat-square)
+<p>
+  <img src="https://img.shields.io/badge/Flutter-70558D?style=flat-square&logo=flutter&logoColor=white" width="97" alt="Flutter">
+  <img src="https://img.shields.io/badge/Oracle_SQL-70558D?style=flat-square" width="103" alt="Oracle SQL">
+  <img src="https://img.shields.io/badge/Streamlit-70558D?style=flat-square&logo=streamlit&logoColor=white" width="118" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Figma-70558D?style=flat-square&logo=figma&logoColor=white" width="90" alt="Figma">
+  <img src="https://img.shields.io/badge/GitHub-70558D?style=flat-square&logo=github&logoColor=white" width="98" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS_Code-70558D?style=flat-square" width="83" alt="VS Code">
+</p>
 
 ### Libraries
 
-![Pandas](https://img.shields.io/badge/Pandas-9B83BE?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-9B83BE?style=flat-square)
-![OpenPyXL](https://img.shields.io/badge/OpenPyXL-9B83BE?style=flat-square)
+<p>
+  <img src="https://img.shields.io/badge/Pandas-9B83BE?style=flat-square&logo=pandas&logoColor=white" width="100" alt="Pandas">
+  <img src="https://img.shields.io/badge/Matplotlib-9B83BE?style=flat-square" width="93" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/OpenPyXL-9B83BE?style=flat-square" width="93" alt="OpenPyXL">
+</p>
 
 ## Selected Projects
 
@@ -136,7 +144,6 @@ ER/EER Modeling · Normalization · Relational Schema Design · SQL Queries
 </tr>
 </table>
 
-
 ## Areas of Exploration
 
 - **Digital Forensics:** Digital evidence, investigation techniques, and forensic analysis.
@@ -146,14 +153,41 @@ ER/EER Modeling · Normalization · Relational Schema Design · SQL Queries
 
 ## Academic Foundations
 
-- Data Structures & Algorithms
-- Operating Systems
-- Computer Architecture
-- Compiler Design
-- Artificial Intelligence
-- Database Systems
-- Software Engineering
-- Human-Centered AI
+<details>
+<summary><b>Academic Foundations</b></summary>
+
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<b>Computer Science Fundamentals</b>
+
+<ul>
+<li>Data Structures & Algorithms</li>
+<li>Operating Systems</li>
+<li>Computer Architecture</li>
+<li>Compiler Design</li>
+</ul>
+
+</td>
+<td width="50%" valign="top">
+
+<b>Applied Computer Science</b>
+
+<ul>
+<li>Artificial Intelligence</li>
+<li>Database Systems</li>
+<li>Software Engineering</li>
+<li>Human-Centered AI</li>
+</ul>
+
+</td>
+</tr>
+</table>
+
+</details>
 
 ## Leadership & Collaboration
 
@@ -176,7 +210,7 @@ Currently pursuing my Bachelor's degree in Computer Science.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aryam-alshehri-70b1063b0/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-9B83BE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="35">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-9B83BE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" width="260">
   </a>
 </p>
 
@@ -185,3 +219,4 @@ Currently pursuing my Bachelor's degree in Computer Science.
 <p align="center">
   <i>Driven by curiosity, guided by analytical thinking, and inspired by innovation.</i>
 </p>
+---
