@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./aryam.svg" width="360" alt="Aryam Alshehri">
+  <img src="./aryam.svg" width="620" alt="Aryam Alshehri | أريام الشهري">
 </p>
 
 <h3 align="center">Computer Science Student at IMSIU</h3>
