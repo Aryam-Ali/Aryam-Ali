@@ -1,15 +1,15 @@
-<h1 align="center">Aryam Alshehri</h1>
+<p align="center">
+  <img src="./aryam.svg" width="360" alt="Aryam Alshehri">
+</p>
+
+<h3 align="center">Computer Science Student at IMSIU</h3>
 
 <p align="center">
-  <b>Computer Science Student</b>
+  Digital Forensics &nbsp; • &nbsp; Artificial Intelligence &nbsp; • &nbsp; Cybersecurity
 </p>
 
 <p align="center">
-  Digital Forensics · Artificial Intelligence · Cybersecurity
-</p>
-
-<p align="center">
-  <i>Exploring the intersection of intelligence, security, and human-centered technology.</i>
+  <i>Exploring intelligence, security, and human-centered technology.</i>
 </p>
 
 ---
@@ -153,38 +153,27 @@ ER/EER Modeling · Normalization · Relational Schema Design · SQL Queries
 
 ## Academic Foundations
 
-<details>
-<summary><b>Academic Foundations</b></summary>
-
-<br>
-
 <table>
-<tr>
-<td width="50%" valign="top">
-
-<b>Computer Science Fundamentals</b>
-
-<ul>
-<li>Data Structures & Algorithms</li>
-<li>Operating Systems</li>
-<li>Computer Architecture</li>
-<li>Compiler Design</li>
-</ul>
-
-</td>
-<td width="50%" valign="top">
-
-<b>Applied Computer Science</b>
-
-<ul>
-<li>Artificial Intelligence</li>
-<li>Database Systems</li>
-<li>Software Engineering</li>
-<li>Human-Centered AI</li>
-</ul>
-
-</td>
-</tr>
+  <tr>
+    <th width="450" align="center">Computer Science Fundamentals</th>
+    <th width="450" align="center">Applied Computer Science</th>
+  </tr>
+  <tr>
+    <td align="center">Data Structures & Algorithms</td>
+    <td align="center">Artificial Intelligence</td>
+  </tr>
+  <tr>
+    <td align="center">Operating Systems</td>
+    <td align="center">Database Systems</td>
+  </tr>
+  <tr>
+    <td align="center">Computer Architecture</td>
+    <td align="center">Software Engineering</td>
+  </tr>
+  <tr>
+    <td align="center">Compiler Design</td>
+    <td align="center">Human-Centered AI</td>
+  </tr>
 </table>
 
 </details>
@@ -219,4 +208,5 @@ Currently pursuing my Bachelor's degree in Computer Science.
 <p align="center">
   <i>Driven by curiosity, guided by analytical thinking, and inspired by innovation.</i>
 </p>
+
 ---
