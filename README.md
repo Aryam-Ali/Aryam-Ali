@@ -50,45 +50,92 @@ Beyond technical development, I value analytical thinking, research, collaborati
 
 ## Selected Projects
 
-### Siftora — Domain-Specific Language
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A custom programming language designed to simplify data processing, analysis, and visualization through an integrated compiler and interactive interface.
+### Siftora
+**Compiler Development**
 
-**Technologies:** Python, Pandas, Matplotlib, Streamlit
+A custom programming language for data processing, analysis, and visualization.
 
-**Concepts:** Compiler Design, Lexical Analysis, Parsing, Semantic Analysis, Code Generation
+<img src="https://img.shields.io/badge/Python-9B83BE?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Streamlit-70558D?style=flat-square&logo=streamlit&logoColor=white">
+<img src="https://img.shields.io/badge/Pandas-9B83BE?style=flat-square&logo=pandas&logoColor=white">
 
-### MIRAYA — Intelligent Fashion Styling
+**Core Concepts**
 
-A human-centered AI fashion styling concept that explores personalized recommendations, intelligent wardrobe matching, accessibility, and explainable AI.
+Lexical Analysis · Parsing · Semantic Analysis · Code Generation
 
-**Technologies:** Figma, Interactive Prototyping
+</td>
+<td width="50%" valign="top">
 
-**Concepts:** Human-Centered AI, Explainable AI, Accessibility, User Experience
+### MIRAYA
+**Human-Centered AI**
+
+An intelligent fashion styling concept focused on personalization, accessibility, and user control.
+
+<img src="https://img.shields.io/badge/Figma-70558D?style=flat-square&logo=figma&logoColor=white">
+<img src="https://img.shields.io/badge/Prototyping-9B83BE?style=flat-square">
+
+**Core Concepts**
+
+Explainable AI · Accessibility · User Experience
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### Connect Four AI
+**Artificial Intelligence**
 
-An intelligent game system implementing and evaluating different AI decision-making algorithms in competitive environments.
+Intelligent game agents implementing and evaluating competitive decision-making algorithms.
 
-**Technologies:** Java
+<img src="https://img.shields.io/badge/Java-9B83BE?style=flat-square&logo=openjdk&logoColor=white">
+<img src="https://img.shields.io/badge/AI_Algorithms-70558D?style=flat-square">
 
-**Concepts:** Minimax, Alpha-Beta Pruning, Monte Carlo Tree Search, Heuristic Evaluation
+**Core Concepts**
+
+Minimax · Alpha-Beta Pruning · MCTS · Heuristic Evaluation
+
+</td>
+<td width="50%" valign="top">
 
 ### Train Reservation System
+**Application Development**
 
-An integrated application designed to support railway reservations, ticketing, train management, scheduling, and maintenance operations.
+An integrated railway reservation, scheduling, and management application.
 
-**Technologies:** Flutter, Dart, Oracle SQL
+<img src="https://img.shields.io/badge/Flutter-70558D?style=flat-square&logo=flutter&logoColor=white">
+<img src="https://img.shields.io/badge/Dart-9B83BE?style=flat-square&logo=dart&logoColor=white">
+<img src="https://img.shields.io/badge/Oracle_SQL-70558D?style=flat-square&logo=oracle&logoColor=white">
 
-**Concepts:** System Design, Database Integration, Software Testing, Reliability
+**Core Concepts**
+
+System Design · Database Integration · Testing · Reliability
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### Library Management Database
+**Database Engineering**
 
-A relational database system designed to manage library resources, memberships, loans, reservations, and payments.
+A relational database system for managing library resources, memberships, loans, reservations, and payments.
 
-**Technologies:** Oracle SQL, draw.io
+<img src="https://img.shields.io/badge/Oracle_SQL-70558D?style=flat-square&logo=oracle&logoColor=white">
+<img src="https://img.shields.io/badge/draw.io-9B83BE?style=flat-square&logo=diagramsdotnet&logoColor=white">
 
-**Concepts:** ER/EER Modeling, Normalization, Relational Schema Design, SQL Queries
+**Core Concepts**
+
+ER/EER Modeling · Normalization · Relational Schema Design · SQL Queries
+
+</td>
+</tr>
+</table>
+
 
 ## Areas of Exploration
 
@@ -120,9 +167,18 @@ My project experience includes team leadership, task coordination, technical imp
 
 Currently pursuing my Bachelor's degree in Computer Science.
 
-## Connect With Me
+## Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-9B83BE?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aryam-alshehri-70b1063b0/)
+<p align="center">
+  Open to professional connections, collaborative projects,
+  and opportunities to learn and innovate.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aryam-alshehri-70b1063b0/">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-9B83BE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="35">
+  </a>
+</p>
 
 ---
 
